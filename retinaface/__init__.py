@@ -1,0 +1,3 @@
+#
+class RetinaFace:
+    pass
